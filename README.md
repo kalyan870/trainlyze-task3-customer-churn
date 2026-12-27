@@ -1,5 +1,9 @@
 ![Customer Churn Prediction](assets/project_header.svg)
 
+[![Live demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F70?style=for-the-badge)](https://kalyan870.github.io/trainlyze-task3-customer-churn/)
+
+🌐 **Live app:** [https://kalyan870.github.io/trainlyze-task3-customer-churn/](https://kalyan870.github.io/trainlyze-task3-customer-churn/)
+
 # Trainlyze Task 3 — Project 1: Customer Churn Prediction
 
 [Notebook](notebooks/churn_prediction.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
