@@ -1,0 +1,58 @@
+# Trainlyze Task 3 — Project 1: Customer Churn Prediction
+
+This project predicts customer churn using IBM’s Telco Customer Churn dataset. The dataset contains 7,043 customer records, including 1,869 churners.
+
+## Method
+
+Customer IDs are excluded. Blank total charges are imputed, categorical fields are one-hot encoded, and a Random Forest with 100 bootstrap trees is trained on a stratified 80/20 split using seed 42. Out-of-bag accuracy is recorded.
+
+## Held-out results
+
+| Metric | Value |
+|---|---:|
+| Accuracy | 78.07% |
+| Balanced accuracy | 68.76% |
+| Precision | 60.80% |
+| Recall | 48.93% |
+| F1 | 54.22% |
+| ROC-AUC | 82.07% |
+| Average precision | 61.21% |
+| OOB accuracy | 78.45% |
+
+### Customer churn distribution
+
+![Customer churn distribution](results/class_balance.png)
+
+### Top feature importance
+
+![Top feature importance](results/feature_importance.png)
+
+### Confusion matrix
+
+![Confusion matrix](results/confusion_matrix.png)
+
+### ROC and precision-recall curves
+
+![ROC and precision-recall curves](results/roc_pr.png)
+
+## Run locally
+
+```bash
+python -m pip install -r requirements.txt
+python train_project.py
+python -m jupyter notebook notebooks/churn_prediction.ipynb
+```
+
+## Files
+
+- `notebooks/churn_prediction.ipynb` — executed walkthrough
+- `train_project.py` — preprocessing, training, evaluation and `predict_churn`
+- `data/telco_sample.csv` — sample without customer IDs
+- `results/` — metrics, feature rankings, predictions, model and charts
+- `docs/` — PDF and editable Word submission reports
+
+The full source CSV is downloaded automatically if absent.
+
+## Source and limitations
+
+[IBM Telco Customer Churn dataset](https://github.com/IBM/telco-customer-churn-on-icp4d). At the 0.5 threshold, 183 of 374 churners are detected and 191 are missed. Recall is 48.93%, so a retention team should evaluate alternative thresholds and review costs before using the model. Feature importance does not establish causality.

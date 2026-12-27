@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.7806955287437899,
+  "balanced_accuracy": 0.6876475754992379,
+  "precision": 0.6079734219269103,
+  "recall": 0.4893048128342246,
+  "f1": 0.5422222222222223,
+  "roc_auc": 0.8207161125319693,
+  "average_precision": 0.6121223724068147,
+  "oob_accuracy": 0.7845225417110401,
+  "test_rows": 1409,
+  "threshold": 0.5,
+  "confusion_matrix": [
+    [
+      917,
+      118
+    ],
+    [
+      191,
+      183
+    ]
+  ],
+  "rows": 7043,
+  "churn_count": 1869,
+  "missing_total_charges": 11
+}
