@@ -1,4 +1,10 @@
+![Customer Churn Prediction](assets/project_header.svg)
+
 # Trainlyze Task 3 — Project 1: Customer Churn Prediction
+
+[Notebook](notebooks/churn_prediction.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
+
+**Held-out accuracy** 78.07%  |  **ROC-AUC** 0.821  |  **Recall** 48.93%
 
 This project predicts customer churn using IBM’s Telco Customer Churn dataset. The dataset contains 7,043 customer records, including 1,869 churners.
 
@@ -56,3 +62,11 @@ The full source CSV is downloaded automatically if absent.
 ## Source and limitations
 
 [IBM Telco Customer Churn dataset](https://github.com/IBM/telco-customer-churn-on-icp4d). At the 0.5 threshold, 183 of 374 churners are detected and 191 are missed. Recall is 48.93%, so a retention team should evaluate alternative thresholds and review costs before using the model. Feature importance does not establish causality.
+
+## Predict from a JSON file
+
+```bash
+python predict.py example.json
+```
+
+The included example contains one real dataset feature record. The command loads the saved model and prints a probability and predicted class. Train first if the model file is missing.

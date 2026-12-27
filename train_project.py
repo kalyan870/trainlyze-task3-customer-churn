@@ -60,7 +60,7 @@ def evaluate(model,Xte,yte):
 def predict_churn(profiles,model=None):
     """Return churn probabilities for records with the training feature columns."""
     if model is None: model=joblib.load(RESULTS/"churn_forest.joblib")
-    frame=pd.DataFrame(profiles)
+    frame=pd.DataFrame([profiles] if isinstance(profiles,dict) else profiles)
     expected=list(model.feature_names_in_)
     if set(frame.columns)!=set(expected): raise ValueError("Provide the complete set of customer features")
     probabilities=model.predict_proba(frame[expected])[:,1]
