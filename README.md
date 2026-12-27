@@ -6,6 +6,14 @@
 
 # Trainlyze Task 3 — Project 1: Customer Churn Prediction
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://kalyan870.github.io/trainlyze-task3-customer-churn/)
+
+🌐 **Live App:** [https://kalyan870.github.io/trainlyze-task3-customer-churn/](https://kalyan870.github.io/trainlyze-task3-customer-churn/)
+
+<!-- live-demo:end -->
+
+
 [Notebook](notebooks/churn_prediction.ipynb) · [Metrics](results/metrics.json) · [Reports](docs/) · [Source](train_project.py)
 
 **Held-out accuracy** 78.07%  |  **ROC-AUC** 0.821  |  **Recall** 48.93%
